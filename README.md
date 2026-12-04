@@ -143,15 +143,9 @@ without restarting other profiles.
 and selects or turns off the exit node from any profile. Build it with
 `make macos-app`; see its [README](macos/TailmixMenu/README.md).
 
-Those changes would need `sudo`, so let your user make them by making it the
-operator:
-
-```sh
-sudo tailmix operator set    # the user who ran sudo
-```
-
-The operator may only connect and disconnect profiles and select or clear the
-exit node. Every other change still requires root.
+Those changes need root or an operator. The first time you use the app,
+choose **Allow <you> to Control tailmix…** to add your user to tailmixd's
+operator list with administrator approval.
 
 ## Updates
 
